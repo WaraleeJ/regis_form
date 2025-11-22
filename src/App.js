@@ -1,24 +1,19 @@
-import logo from './logo.svg';
-import './App.css';
+import { ConfigProvider } from "antd";
+
+import Header from "./components/Header";
+import Navbar from "./components/Navbar";
 
 function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
+    <ConfigProvider
+      theme={{token: {fontFamily: "Inria Serif"}}}>
+        {/* <div className="grid grid-rows- bg-green-100"> */}
+          {/* <div className="row-span-1"> */}
+            <Header header_name="Employee information" />
+          {/* </div> */}
+          <Navbar />
+        {/* </div> */}
+    </ConfigProvider>
   );
 }
 
